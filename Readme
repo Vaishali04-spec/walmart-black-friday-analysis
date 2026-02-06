@@ -1,0 +1,81 @@
+# Walmart – Purchase Analysis using Confidence Intervals & CLT
+
+## About Walmart
+Walmart Inc. is an American multinational retail corporation that operates a chain of supercenters, discount department stores, and grocery stores. With more than 100 million customers worldwide, Walmart relies heavily on data-driven insights to understand customer behavior and optimize business decisions.
+
+---
+
+## Business Problem
+The management team at Walmart wants to analyze customer purchase behavior, specifically **purchase amount**, with respect to **gender and other demographic factors**.
+
+The primary business question is:
+- **Do women spend more on Black Friday than men?**
+
+For the purpose of analysis, it is assumed that:
+- 50 million customers are male  
+- 50 million customers are female  
+
+Statistical methods are applied to determine whether observed differences in spending are significant and meaningful for business decisions.
+
+---
+
+## Dataset Description
+The dataset contains transactional data of customers who made purchases during Black Friday at Walmart stores.
+
+### Features
+- **User_ID**: Unique user identifier  
+- **Product_ID**: Unique product identifier  
+- **Gender**: Gender of the customer  
+- **Age**: Age group (binned)  
+- **Occupation**: Occupation category (masked)  
+- **City_Category**: City category (A, B, C)  
+- **StayInCurrentCityYears**: Number of years in the current city  
+- **Marital_Status**: Marital status  
+- **ProductCategory**: Product category (masked)  
+- **Purchase**: Purchase amount  
+
+---
+
+## Objectives
+- Analyze purchase behavior based on gender
+- Apply **Central Limit Theorem (CLT)** to sampling distributions
+- Construct **confidence intervals** for average purchase amounts
+- Compare male vs female spending patterns
+- Support business decisions using statistical evidence
+
+---
+
+## Analysis Performed
+- Data cleaning and preprocessing
+- Exploratory data analysis (EDA)
+- Sampling and application of CLT
+- Confidence interval estimation for mean purchase amount
+- Gender-based spending comparison
+- Visualization of purchase distributions
+
+---
+
+## Tools & Technologies
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib / Seaborn  
+- Statistics (Confidence Intervals, CLT)  
+- Jupyter Notebook  
+
+---
+
+## Key Insights (Sample)
+- Average purchase amounts differ between male and female customers
+- Confidence intervals help quantify uncertainty in population estimates
+- CLT enables reliable inference even with skewed purchase distributions
+- Gender-based analysis can inform targeted marketing strategies
+
+---
+
+## Business Impact
+- Helps Walmart understand gender-specific spending behavior
+- Supports data-driven promotional and pricing strategies
+- Reduces decision-making risk using statistical confidence
+- Improves targeting during high-revenue events like Black Friday
+
